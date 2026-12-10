@@ -1,0 +1,6 @@
+torch
+torchvision
+librosa
+matplotlib
+numpy
+pillow
